@@ -29,9 +29,9 @@ Feel free to send me an email if you want to chat or collaborate with me on thos
 ``` yaml {.paper}
 title: "From Tarski to Russell : Bridging Explicit and Implicit presentations of Type Theory"
 authors: Thierry Coquand, Raphaël Sterbac
-venue: Submitted at TYPES 2026 Post-proceedings 
+venue: Submitted at TYPES Post-proceedings 
 url: https://arxiv.org/abs/2611.37388 
-year: 2027 
+year: 2026 
 files:
   - text: PDF 
     type: pdf 
