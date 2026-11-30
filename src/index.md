@@ -1,8 +1,8 @@
 ---
 title: Raphaël Sterbac Personal page
 author: Raphaël Sterbac
-shortbio: Master's student in Computer Science at ENS Paris-Saclay
-description-meta: Master's student in Computer Science at ENS Paris-Saclay
+shortbio: Master's student at ENS Paris-Saclay
+description-meta: Master's student at ENS Paris-Saclay
 og-url: https://raphael-sterbac.github.io
 og-picture: img/lambda.png
 location: Paris/Saclay 
@@ -17,7 +17,6 @@ github: raphael-sterbac
 mastodon: https://mathstodon.xyz/@Raphac
 scholar: https://scholar.google.fr/citations?user=NoT9PCUAAAAJ&hl=fr
 dblp: https://dblp.org/pid/442/7965 
-linkedin: https://linkedin.com/in/raphael-sterbac
 ---
 
 Hi ! I am Raphaël, currently a master's student in Computer Science and Maths at ENS Paris-Saclay.
