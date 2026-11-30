@@ -35,7 +35,7 @@ files:
   - text: PDF 
     type: pdf 
     src: https://arxiv.org/pdf/2611.37388 
-  - text: Implementation 
+  - text: Formalisation 
     type: code 
     src: https://github.com/raphael-sterbac/Russell-Tarski-Equivalence 
 ```
