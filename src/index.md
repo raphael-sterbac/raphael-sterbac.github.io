@@ -27,6 +27,21 @@ Feel free to send me an email if you want to chat or collaborate with me on thos
 
 # Publications
 ``` yaml {.paper}
+title: "From Tarski to Russell : Bridging Explicit and Implicit presentations of Type Theory"
+authors: Thierry Coquand, Raphaël Sterbac
+venue: Submitted at TYPES 2026 Post-proceedings 
+url: https://arxiv.org/abs/2611.37388 
+year: 2027 
+files:
+  - text: PDF 
+    type: pdf 
+    src: https://arxiv.org/pdf/2607.11329
+  - text: Implementation 
+    type: code 
+    src: https://github.com/raphael-sterbac/Russell-Tarski-Equivalence 
+```
+
+``` yaml {.paper}
 title: "Fuss-free cumulative universes: theory and practice"
 authors: Raphaël Sterbac, Jonathan Sterling
 venue: Accepted at POPL 
