@@ -25,20 +25,6 @@ My main research interests include Type theory, Logic, Category theory, Proof As
 Feel free to send me an email if you want to chat or collaborate with me on those topics :)
 
 # Publications
-``` yaml {.paper}
-title: "From Tarski to Russell : Bridging Explicit and Implicit presentations of Type Theory"
-authors: Thierry Coquand, Raphaël Sterbac
-venue: Submitted at TYPES Post-proceedings 
-url: https://arxiv.org/abs/2611.37388 
-year: 2026 
-files:
-  - text: PDF 
-    type: pdf 
-    src: https://arxiv.org/pdf/2611.37388 
-  - text: Formalisation 
-    type: code 
-    src: https://github.com/raphael-sterbac/Russell-Tarski-Equivalence 
-```
 
 ``` yaml {.paper}
 title: "Fuss-free cumulative universes: theory and practice"
@@ -53,6 +39,21 @@ files:
   - text: Implementation 
     type: code 
     src: https://github.com/raphael-sterbac/elaboration-universes/tree/main 
+```
+
+``` yaml {.paper}
+title: "From Tarski to Russell : Bridging Explicit and Implicit presentations of Type Theory"
+authors: Thierry Coquand, Raphaël Sterbac
+venue: Submitted at TYPES Post-proceedings 
+url: https://arxiv.org/abs/2611.37388 
+year: 2026 
+files:
+  - text: PDF 
+    type: pdf 
+    src: https://arxiv.org/pdf/2611.37388 
+  - text: Formalisation 
+    type: code 
+    src: https://github.com/raphael-sterbac/Russell-Tarski-Equivalence 
 ```
 
 # Talks
