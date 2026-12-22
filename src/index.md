@@ -60,7 +60,7 @@ files:
 ``` yaml {.paper}
 title:  Cumulative universes in theory and practice
 authors: Raphaël Sterbac 
-venue: HoTT/UF 
+venue: Contributed talk at HoTT/UF 
 url: https://hott-uf.github.io/2026/abstracts/HoTTUF_2026_paper_13.pdf
 year: 2026 
 files:
@@ -78,7 +78,7 @@ files:
 ``` yaml {.paper}
 title:  Cumulative universe hierarchies and their equivalence in dependent type theory
 authors: Raphaël Sterbac 
-venue: TYPES 
+venue: Contributed talk at TYPES 
 url: https://types2026.cse.chalmers.se/abstracts/23.pdf
 year: 2026 
 files:
@@ -96,7 +96,7 @@ files:
 ``` yaml {.paper}
 title: Cumulative universe hierarchies and their equivalence in dependent type theory
 authors: Raphaël Sterbac 
-venue: Weekly seminar of the CLASH team at Cambridge University
+venue: Seminar Talk at SANDWICH Seminar, Cambridge CST 
 url: files/sandwich.pdf 
 year: 2026 
 files:
